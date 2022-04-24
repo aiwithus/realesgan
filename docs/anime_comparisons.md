@@ -1,5 +1,7 @@
 # Comparisons among different anime models
 
+[English](anime_comparisons.md) **|** [简体中文](anime_comparisons_CN.md)
+
 ## Update News
 
 - 2022/04/24: Release **AnimeVideo-v3**. We have made the following improvements:
@@ -15,9 +17,7 @@ We have compared our RealESRGAN-AnimeVideo-v3 with the following methods.
 Our RealESRGAN-AnimeVideo-v3 can achieve better results with faster inference speed.
 
 - [waifu2x](https://github.com/nihui/waifu2x-ncnn-vulkan) with the hyperparameters: `tile=0`, `noiselevel=2`
-
-- [Real-CUGAN](https://github.com/bilibili/ailab/tree/main/Real-CUGAN):
-  we use the [20220227](https://github.com/bilibili/ailab/releases/tag/Real-CUGAN-add-faster-low-memory-mode) version, the hyperparameters are: `cache_mode=0`, `tile=0`, `alpha=1`.
+- [Real-CUGAN](https://github.com/bilibili/ailab/tree/main/Real-CUGAN): we use the [20220227](https://github.com/bilibili/ailab/releases/tag/Real-CUGAN-add-faster-low-memory-mode) version, the hyperparameters are: `cache_mode=0`, `tile=0`, `alpha=1`.
 - our RealESRGAN-AnimeVideo-v3
 
 ## Results
